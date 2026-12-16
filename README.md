@@ -1,6 +1,6 @@
 Markdown# Post-Quantum Security & Cryptography Workshop
 
-Hands-on lab repository for the **Computer Society of Kimathi (CSOK)** Cybersecurity session on **Quantum Computing Threats & Post-Quantum Cryptography (PQC)**.
+Hands-on lab repository for the  Cybersecurity session on **Quantum Computing Threats & Post-Quantum Cryptography (PQC)**.
 
 ---
 
