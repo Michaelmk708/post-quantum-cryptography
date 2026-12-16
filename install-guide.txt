@@ -1,0 +1,6 @@
+#create virtual environment
+python -m venv venv
+source venv/bin/activate
+
+#install qiskit-aer
+pip install qiskit qiskit-aer
